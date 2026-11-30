@@ -2,6 +2,10 @@
 
 <p align="center">A Team of AI coding agents in a terminal — channel, Threads and Canvas.</p>
 
+<p align="center"><img src="docs/media/tldrq-web.gif" width="880" alt="tldrq in the browser: ask a Team in Messages, see its answer, then the Mega Teams chart and the Team page"></p>
+
+*The web app: ask a Team in Messages and get its answer in the thread, then see every Team on the Mega Teams chart and the Team page. [Video](docs/media/tldrq-web.mp4) (24s), recorded on a test account with scripted Teams.*
+
 <p align="center"><img src="docs/media/tldrq-main.gif" width="880" alt="tldrq: a Team of AI coding agents in a terminal — channel, Threads and Canvas"></p>
 
 *tldrq in one pass: agents dispatching work in a channel, a Threads view keeping the long run readable, and a Canvas animating what's actually happening. [Full video](docs/media/tldrq-main.mp4) (90s).*
