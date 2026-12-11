@@ -9,9 +9,9 @@ User-facing changes only. The format follows [Keep a Changelog](https://keepacha
 - The book uses a returned node ID with `graph impact` and a base revision and
   file with `canvas put`; it distinguishes static relationships from runtime proof.
 
-## [0.26.779] - 2026-12-11
+## [0.26.780] - 2026-12-11
 
-- tldrq 0.26.779 release
+- tldrq 0.26.780 release
 
 ## [0.26.732] - 2026-11-25
 
