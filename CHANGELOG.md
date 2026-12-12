@@ -4,14 +4,17 @@ User-facing changes only. The format follows [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+- In an interactive terminal, run `tldrq` to open your Team. Sign in first when prompted.
+  The dashboard moved from bare `tldrq` to `tldrq ui terminal`.
+
 - README demo films re-recorded on 0.26.601 (main tour, threads and canvas): one human room after Form team, scripted demo agents. No app changes.
 - Clarify builtin engineering regression evidence, authorized model calibration, sourced numerical claims, bounded debates and accountable decisions within existing authorization.
 - The book uses a returned node ID with `graph impact` and a base revision and
   file with `canvas put`; it distinguishes static relationships from runtime proof.
 
-## [0.26.780] - 2026-12-11
+## [0.26.781] - 2026-12-12
 
-- tldrq 0.26.780 release
+- tldrq 0.26.781 release
 
 ## [0.26.732] - 2026-11-25
 
