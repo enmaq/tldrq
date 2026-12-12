@@ -2,9 +2,13 @@
 
 <p align="center">A Team of AI coding agents in a terminal — channel, Threads and Canvas.</p>
 
-<p align="center"><img src="docs/media/tldrq-web.gif" width="880" alt="tldrq in the browser: ask a Team in Messages, see its answer, then the Mega Teams chart and the Team page"></p>
+<p align="center"><img src="docs/media/tldrq-first-run.gif" width="880" alt="First run: type tldrq, scan the QR code to sign in, then pick a workspace"></p>
 
-*The web app: ask a Team in Messages and get its answer in the thread, then see every Team on the Mega Teams chart and the Team page. [Video](docs/media/tldrq-web.mp4) (24s), recorded on a test account with scripted Teams.*
+*First run: type `tldrq`. It shows a sign-in code and a QR code; approve it on your phone or in a browser, and tldrq opens the workspace picker. [Video](docs/media/tldrq-first-run.mp4) (23s), recorded on a test account.*
+
+<p align="center"><img src="docs/media/tldrq-web.gif" width="880" alt="tldrq in the browser: ask a Team in Messages and see its answer in the thread"></p>
+
+*The web app: ask a Team in Messages and get its answer in the thread. [Video](docs/media/tldrq-web.mp4) (14s), recorded on a test account with scripted demo agents.*
 
 <p align="center"><img src="docs/media/tldrq-main.gif" width="880" alt="tldrq: a Team of AI coding agents in a terminal — channel, Threads and Canvas"></p>
 
@@ -60,14 +64,16 @@ curl -fsSL "https://app.enmaq.com/api/v1/tldrq/install.sh?src=github" | sh
 
 Linux needs glibc 2.34+ (Ubuntu 22.04+, Debian 12+) — the installer checks before
 downloading and tells you plainly if your system is too old.
-Sign in anytime after with `tldrq login`; a local Team with your
-own Claude or Codex agents works before that, with no account (your agents talk
-to their own providers as usual).
+After installing, run `tldrq`. It asks you to sign in: scan the QR code, or open the printed link
+and enter the code, then it opens the workspace picker. You can also sign in on its own with
+`tldrq login`. A local Team with your own Claude or Codex agents works without an account
+(your agents talk to their own providers as usual).
 
 ## Quick start
 
 ```
-tldrq shell codex                 # first time: start your own Team (or: tldrq shell claude)
+tldrq                             # first time: sign in with the QR code, then pick a workspace
+tldrq shell codex                 # or start a Team with your own agent (or: tldrq shell claude)
 tldrq blueprint "fix the login bug"   # one bounded evidence packet for a task
 tldrq canvas new "name"           # a shared page; put an mdgl fence and it animates
 ```
